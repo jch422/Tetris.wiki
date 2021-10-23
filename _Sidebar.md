@@ -1,0 +1,23 @@
+## :house: [홈](https://github.com/jch422/Tetris/wiki)
+## :art: 기획
+  - [Requirements](https://github.com/jch422/Tetris/wiki)
+  - [Wire Frame](https://github.com/jch422/Tetris/wiki)
+## :memo: 기록
+  <details>
+    <summary>:brain: 기술 공유</summary>
+    <ul>
+    <li><a href="#">Socket.IO</a></li>
+    </ul>
+  </details>
+  <details>
+    <summary>:thinking: 트러블슈팅</summary>
+    <ul>
+      <li><a href="#">TS #1</a></li>
+    </ul>
+  </details>
+  <details>
+    <summary>:link: 참고 링크</summary>
+    <ul>
+      <li><a href="https://www.youtube.com/watch?v=JFQOgt5DMBY&list=PLe9WXHRkq9p2Yl0z2zskv-FhP5sinISTc&index=2">HTML5 Canvas 캔버스 라이브 강좌 #1</a></li>
+    </ul>
+  </details>
