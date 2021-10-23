@@ -1,6 +1,6 @@
 ## :house: [홈](https://github.com/jch422/Tetris/wiki)
 ## :art: 기획
-  - [Requirements](https://github.com/jch422/Tetris/wiki)
+  - [Requirements](https://github.com/jch422/Tetris/wiki/Requirements)
   - [Wire Frame](https://github.com/jch422/Tetris/wiki)
 ## :memo: 기록
   <details>
