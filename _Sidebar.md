@@ -2,7 +2,7 @@
 ## :art: 기획
   - [Motive](https://github.com/jch422/Tetris/wiki/Motive)
   - [Requirements](https://github.com/jch422/Tetris/wiki/Requirements)
-  - [Wire Frame](https://github.com/jch422/Tetris/wiki)
+  - [Wireframe](https://github.com/jch422/Tetris/wiki/Wireframe)
 ## :memo: 기록
   <details>
     <summary>:brain: 기술 공유</summary>
