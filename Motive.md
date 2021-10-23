@@ -1,8 +1,8 @@
 ### 내 관심사 구현하기
 - [첫 프로젝트](https://github.com/codestates/TFT-Guide)때는 [TFT 게임](https://teamfighttactics.leagueoflegends.com/ko-kr/) 챔프 추천 서비스를 주제로 진행했습니다.
 - 게임을 좋아하는 만큼, 게임과 관련된 프로젝트 주제를 정해서 개발을 진행할 때 굉장히 즐거웠고, 더 몰입할 수 있었습니다.
-- 구체적인 기술스택을 정하지는 않았지만, 고전 게임인 Tetris를 직접 구현해보면 재밌을 것 같다고 생각했습니다.(vanilla JS or React)
-- Tetris 이외에도 구현해보고 싶은 게임은 여러개 있지만, 프로젝트 진행기간(2주)를 고려해서 Tetris가 적정 난이도라고 생각했습니다.
+- 구체적인 기술스택은 고민중이지만, 고전 게임인 Tetris를 직접 구현해보면 재밌을 것 같다고 생각했습니다.(vanilla JS or React)
+- Tetris 이외에도 구현해보고 싶은 게임은 여러개 있지만, 프로젝트 진행기간(2주)을 고려해서 Tetris가 적정 난이도라고 생각했습니다.
 
 ### 공부해서 적용해보고 싶은 기술
 - [Socket.IO](https://socket.io/docs/v4/)
