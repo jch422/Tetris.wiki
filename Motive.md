@@ -12,5 +12,5 @@
     - 고등학생 때 친구들과 페이스북에서 테트리스 게임을 했던 추억이 있습니다.(현재는 지원하지 않는 것 같습니다...)
     - ![image](https://user-images.githubusercontent.com/38288479/138546496-0b8c60d3-c559-4782-a247-ab6fc1d624ef.png)
 - [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations)
-  - Canvas를 적용해서 좋은 UI를 만든 프로젝트들이 굉장히 인상깊었습니다.
+  - Canvas를 적용해서 좋은 UI를 구현한 프로젝트들이 굉장히 인상깊었습니다.
   - 디자인 능력은 많이 부족하지만, Canvas를 학습해서 조금은 역동적인 UI를 구현해보고 싶습니다.
