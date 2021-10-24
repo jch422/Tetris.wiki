@@ -14,3 +14,4 @@
 - [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations)
   - Canvas를 적용해서 좋은 UI를 구현한 프로젝트들이 굉장히 인상깊었습니다.
   - 디자인 능력은 많이 부족하지만, Canvas를 학습해서 조금은 역동적인 UI를 구현해보고 싶습니다.
+    - ex) 눈 내리는 배경
