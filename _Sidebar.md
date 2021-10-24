@@ -4,6 +4,7 @@
   - [Requirements](https://github.com/jch422/Tetris/wiki/Requirements)
   - [Wireframe](https://github.com/jch422/Tetris/wiki/Wireframe)
   - [UI Design](https://github.com/jch422/Tetris/wiki/UI-Design)
+  - [Flow Chart](https://github.com/jch422/Tetris/wiki/Flow-Chart)
 ## :memo: 기록
   <details>
     <summary>:brain: 기술 공유</summary>
