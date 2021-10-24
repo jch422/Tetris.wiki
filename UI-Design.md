@@ -3,4 +3,4 @@
 
 
 ### 게임 플레이
-![image](https://user-images.githubusercontent.com/38288479/138587100-592d0790-a859-4d21-b2d9-f4a37d02e445.png)
+![image](https://user-images.githubusercontent.com/38288479/138587823-3673c0a1-a029-4e25-aa53-785681181f4f.png)
