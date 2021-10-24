@@ -1,5 +1,5 @@
 ### `메인화면`
-![image](https://user-images.githubusercontent.com/38288479/138548961-19ab71d5-357b-4e61-9538-3724d9c4eba0.png)
+![image](https://user-images.githubusercontent.com/38288479/138587716-2b381db4-dc61-415d-a2a1-6e4f88ef9196.png)
 
 ### `게임 생성`
 ![image](https://user-images.githubusercontent.com/38288479/138586017-767ff064-cb88-4c95-a2e9-2952bd69c1f2.png)
