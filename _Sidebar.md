@@ -3,7 +3,7 @@
   - [Motive](https://github.com/jch422/Tetris/wiki/Motive)
   - [Requirements](https://github.com/jch422/Tetris/wiki/Requirements)
   - [Wireframe](https://github.com/jch422/Tetris/wiki/Wireframe)
-  - [UI Design](https://github.com/jch422/Tetris/wiki)
+  - [UI Design](https://github.com/jch422/Tetris/wiki/UI-Design)
 ## :memo: 기록
   <details>
     <summary>:brain: 기술 공유</summary>
