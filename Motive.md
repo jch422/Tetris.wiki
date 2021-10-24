@@ -9,7 +9,7 @@
   - 다른 팀들의 파이널 프로젝트를 둘러보면서, 실시간 채팅을 구현한 것을 보고 굉장히 멋있다고 느꼈습니다.
   - 웹소켓 혹은 Socket.IO를 사용해본 적은 없지만, 이번 기회에 공부해서 네트워크를 더 잘 이해하고 싶습니다.
   - 더불어 두명이서 진행하는 테트리스를 구현하면 재밌을 것 같다는 생각이 들었습니다.
-    - 고등학생 때 친구들과 페이스북에서 테트리스 게임을 했던 추억이 있습니다.(현재는 지원하지 않는 것 같습니다...)
+    - 고등학생 때 친구들과 [페이스북에서 테트리스 게임](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=sunyoung2218&logNo=220495883476)을 했던 추억이 있습니다.(현재는 지원하지 않는 것 같습니다...)
   ![image](https://user-images.githubusercontent.com/38288479/138546496-0b8c60d3-c559-4782-a247-ab6fc1d624ef.png)  
 - [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations)
   - Canvas를 적용해서 좋은 UI를 구현한 프로젝트들이 굉장히 인상깊었습니다.
