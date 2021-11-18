@@ -9,7 +9,7 @@
   <details>
     <summary>:memo: Dev Log</summary>
     <ul>
-    <li><a href="#">11.18</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/11.18">11.18</a></li>
     </ul>
   </details>
   <details>
