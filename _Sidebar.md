@@ -7,6 +7,12 @@
   - [Flow Chart](https://github.com/jch422/Tetris/wiki/Flow-Chart)
 ## :memo: 기록
   <details>
+    <summary>:memo: Dev Log</summary>
+    <ul>
+    <li><a href="#">11.18</a></li>
+    </ul>
+  </details>
+  <details>
     <summary>:brain: 기술 공유</summary>
     <ul>
     <li><a href="#">Socket.IO</a></li>
