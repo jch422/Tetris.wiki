@@ -31,6 +31,6 @@
     <ul>
       <li><a href="https://www.youtube.com/watch?v=JFQOgt5DMBY&list=PLe9WXHRkq9p2Yl0z2zskv-FhP5sinISTc&index=2">HTML5 Canvas 캔버스 라이브 강좌 #1</a></li>
       <li><a href="https://dev.to/jakepartusch/how-to-create-a-button-with-a-div-in-react-and-why-you-shouldn-t-1743">div로 버튼을 만들면 안좋은 이유</a></li>
-      <li><a href="https://studiomeal.com/archives/533" />CSS Grid 익히기</li>
+      <li><a href="https://studiomeal.com/archives/533">CSS Grid 익히기</a></li>
     </ul>
   </details>
