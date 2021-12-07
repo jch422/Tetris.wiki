@@ -15,6 +15,7 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.03">12.03</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.04">12.04</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.06">12.06</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.07">12.07</a></li>
     </ul>
   </details>
   <details>
