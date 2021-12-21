@@ -1,3 +1,5 @@
+아래방향키 -> drop 가속 -> 아래방향키 떼었을 때 drop 속도 정상화
+```js
 const useAnimationFrame = (callback, _delay, started) => {
   const [delay, setDelay] = useState(_delay);
   const timeRef = useRef(0);
@@ -33,3 +35,4 @@ const useAnimationFrame = (callback, _delay, started) => {
 
   return [delay, setDelay, cancelAnimation];
 };
+```
