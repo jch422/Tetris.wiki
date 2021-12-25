@@ -22,6 +22,12 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.13">12.13</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.14">12.14</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.15">12.15</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.18">12.18</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.19">12.19</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.20">12.20</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.23">12.23</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.24">12.24</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.25">12.25</a></li>
     </ul>
   </details>
   <details>
