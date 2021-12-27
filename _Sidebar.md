@@ -54,7 +54,7 @@
       <li><a href="https://dev.to/jakepartusch/how-to-create-a-button-with-a-div-in-react-and-why-you-shouldn-t-1743">div로 버튼을 만들면 안좋은 이유</a></li>
       <li><a href="https://studiomeal.com/archives/533">CSS Grid 익히기</a></li>
       <li><a href="https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0">Git commit 컨벤션</a></li>
-<li><a href="">React.memo가 왜 default가 아닌가https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/#memoize-everything</a></li>
+<li><a href="https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/#memoize-everything">React.memo가 왜 default가 아닌가</a></li>
 <li><a href="https://blog.logrocket.com/learn-react-portals-by-example/">React Portal 언제 쓰면 좋을까</a></li>
     </ul>
   </details>
