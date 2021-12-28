@@ -27,6 +27,7 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.03">12.03</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.04">12.04</a></li>
 </ul>
+</details>
 <details>
 <summary>12/05 ~ 12/11</summary>
 <ul>
