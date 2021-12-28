@@ -8,6 +8,8 @@
 ## :memo: 기록
   <details>
     <summary>:memo: Dev Log</summary>
+<ul>
+<li>
 <details>
 <summary>11/14 ~ 11/20</summary>
 <ul>
@@ -15,12 +17,18 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/11.20">11.20</a></li>
 </ul>
 </details>
+</li>
+
+<li>
 <details>
 <summary>11/21 ~ 11/27</summary>
 <ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/11.23">11.23</a></li>
 </ul>
 </details>
+</li>
+
+<li>
 <details>
 <summary>11/28 ~ 12/04</summary>
 <ul>
@@ -28,6 +36,9 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.04">12.04</a></li>
 </ul>
 </details>
+</li>
+
+<li>
 <details>
 <summary>12/05 ~ 12/11</summary>
 <ul>
@@ -37,6 +48,9 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.11">12.11</a></li>
 </ul>
 </details>
+</li>
+
+<li>
 <details>
 <summary>12/12 ~ 12/18</summary>
 <ul>
@@ -47,6 +61,9 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.18">12.18</a></li>
 </ul>
 </details>
+</li>
+
+<li>
 <details>
 <summary>12/19 ~ 12/25</summary>
 <ul>
@@ -57,6 +74,9 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.25">12.25</a></li>
 </ul>
 </details>
+</li>
+
+<li>
 <details>
 <summary>12/26 ~ 01/01</summary>
 <ul>
@@ -65,12 +85,26 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.28">12.28</a></li>
 </ul>
 </details>
+</li>
+
+<li>
 <details>
 <summary>01/02 ~ 01/08</summary>
 <ul>
 <li><a href="">TO BE ADDED</a></li>
 </ul>
 </details>
+</li>
+
+</ul>
+
+
+
+
+
+
+
+
 </details>
   </details>
   <details>
