@@ -57,5 +57,6 @@
 <li><a href="https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/#memoize-everything">React.memo가 왜 default가 아닌가</a></li>
 <li><a href="https://blog.logrocket.com/learn-react-portals-by-example/">React Portal 언제 쓰면 좋을까</a></li>
 <li><a href="https://www.robinwieruch.de/webpack-font/">Webpack 5 폰트 사용하기</a></li>
+<li><a href="https://stackoverflow.com/questions/34704750/one-line-if-vs-in-javascript">if condition vs && </a></li>
     </ul>
   </details>
