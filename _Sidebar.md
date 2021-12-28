@@ -1,14 +1,19 @@
 ## :house: [홈](https://github.com/jch422/Tetris/wiki)
+
 ## :art: 기획
-  - [Motive](https://github.com/jch422/Tetris/wiki/Motive)
-  - [Requirements](https://github.com/jch422/Tetris/wiki/Requirements)
-  - [Wireframe](https://github.com/jch422/Tetris/wiki/Wireframe)
-  - [UI Design](https://github.com/jch422/Tetris/wiki/UI-Design)
-  - [Flow Chart](https://github.com/jch422/Tetris/wiki/Flow-Chart)
+
+- [Motive](https://github.com/jch422/Tetris/wiki/Motive)
+- [Requirements](https://github.com/jch422/Tetris/wiki/Requirements)
+- [Wireframe](https://github.com/jch422/Tetris/wiki/Wireframe)
+- [UI Design](https://github.com/jch422/Tetris/wiki/UI-Design)
+- [Flow Chart](https://github.com/jch422/Tetris/wiki/Flow-Chart)
+
 ## :memo: 기록
-  <details>
-    <summary>:memo: Dev Log</summary>
+
+<details>
+<summary>:memo: Dev Log</summary>
 <ul>
+
 <li>
 <details>
 <summary>11/14 ~ 11/20</summary>
@@ -98,21 +103,15 @@
 
 </ul>
 
-
-
-
-
-
-
-
 </details>
-  </details>
+
   <details>
     <summary>:brain: 기술 공유</summary>
     <ul>
     <li><a href="#">Socket.IO</a></li>
     </ul>
   </details>
+
   <details>
     <summary>:thinking: 트러블슈팅</summary>
     <ul>
@@ -122,6 +121,7 @@
       <li><a href="https://github.com/jch422/Tetris/wiki/cancelAnimationFrame-%EC%98%A4%EB%A5%98">cancelAnimationFrame 에러</a></li>
 </ul>
   </details>
+  
   <details>
     <summary>:link: 참고 링크</summary>
     <ul>
