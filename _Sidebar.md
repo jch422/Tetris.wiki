@@ -8,29 +8,69 @@
 ## :memo: 기록
   <details>
     <summary>:memo: Dev Log</summary>
-    <ul>
+<details>
+<summary>11/14 ~ 11/20</summary>
+<ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/11.18">11.18</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/11.20">11.20</a></li>
+</ul>
+</details>
+<details>
+<summary>11/21 ~ 11/27</summary>
+<ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/11.23">11.23</a></li>
+</ul>
+</details>
+<details>
+<summary>11/28 ~ 12/04</summary>
+<ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.03">12.03</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.04">12.04</a></li>
+</ul>
+<details>
+<summary>12/05 ~ 12/11</summary>
+<ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.06">12.06</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.07">12.07</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.10">12.10</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.11">12.11</a></li>
+</ul>
+</details>
+<details>
+<summary>12/12 ~ 12/18</summary>
+<ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.12">12.12</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.13">12.13</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.14">12.14</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.15">12.15</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.18">12.18</a></li>
+</ul>
+</details>
+<details>
+<summary>12/19 ~ 12/25</summary>
+<ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.19">12.19</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.20">12.20</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.23">12.23</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.24">12.24</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.25">12.25</a></li>
+</ul>
+</details>
+<details>
+<summary>12/26 ~ 01/01</summary>
+<ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.26">12.26</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.27">12.27</a></li>
-    </ul>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.28">12.28</a></li>
+</ul>
+</details>
+<details>
+<summary>01/02 ~ 01/08</summary>
+<ul>
+<li><a href="">TO BE ADDED</a></li>
+</ul>
+</details>
+
   </details>
   <details>
     <summary>:brain: 기술 공유</summary>
