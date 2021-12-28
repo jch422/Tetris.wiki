@@ -70,7 +70,7 @@
 <li><a href="">TO BE ADDED</a></li>
 </ul>
 </details>
-
+</details>
   </details>
   <details>
     <summary>:brain: 기술 공유</summary>
