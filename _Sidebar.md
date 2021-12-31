@@ -73,7 +73,7 @@
 <summary>12/19 ~ 12/25</summary>
 <ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.19">12.19 Items</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.20">12.20</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.20">12.20 React.memo</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.23">12.23</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.24">12.24</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.25">12.25</a></li>
