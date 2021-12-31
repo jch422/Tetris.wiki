@@ -18,8 +18,8 @@
 <details>
 <summary>11/14 ~ 11/20</summary>
 <ul>
-    <li><a href="https://github.com/jch422/Tetris/wiki/11.18">11.18</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/11.20">11.20</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/11.18">11.18 Client 환경설정</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/11.20">11.20 Server 환경설정</a></li>
 </ul>
 </details>
 </li>
@@ -28,7 +28,7 @@
 <details>
 <summary>11/21 ~ 11/27</summary>
 <ul>
-    <li><a href="https://github.com/jch422/Tetris/wiki/11.23">11.23</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/11.23">11.23 Socket.io 테스트</a></li>
 </ul>
 </details>
 </li>
@@ -37,8 +37,8 @@
 <details>
 <summary>11/28 ~ 12/04</summary>
 <ul>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.03">12.03</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.04">12.04</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.03">12.03 useInput</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.04">12.04 CreateRoom 개선</a></li>
 </ul>
 </details>
 </li>
@@ -47,10 +47,10 @@
 <details>
 <summary>12/05 ~ 12/11</summary>
 <ul>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.06">12.06</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.07">12.07</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.10">12.10</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.11">12.11</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.06">12.06 useValidate</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.07">12.07 react-router</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.10">12.10 useArena</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.11">12.11 Tetris</a></li>
 </ul>
 </details>
 </li>
@@ -59,11 +59,11 @@
 <details>
 <summary>12/12 ~ 12/18</summary>
 <ul>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.12">12.12</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.13">12.13</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.14">12.14</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.15">12.15</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.18">12.18</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.12">12.12 Opponent</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.13">12.13 FullRoom</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.14">12.14 useReducer</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.15">12.15 Timer</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.18">12.18 useModal</a></li>
 </ul>
 </details>
 </li>
@@ -72,7 +72,7 @@
 <details>
 <summary>12/19 ~ 12/25</summary>
 <ul>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.19">12.19</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.19">12.19 Items</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.20">12.20</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.23">12.23</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.24">12.24</a></li>
