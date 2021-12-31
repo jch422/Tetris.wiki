@@ -89,7 +89,7 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.27">12.27</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.28">12.28</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.29">12.29</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.30">12.30</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.30">12.30 Heroku & Netlify</a></li>
 </ul>
 </details>
 </li>
