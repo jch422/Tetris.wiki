@@ -135,5 +135,6 @@
 <li><a href="https://blog.logrocket.com/learn-react-portals-by-example/">React Portal 언제 쓰면 좋을까</a></li>
 <li><a href="https://www.robinwieruch.de/webpack-font/">Webpack 5 폰트 사용하기</a></li>
 <li><a href="https://stackoverflow.com/questions/34704750/one-line-if-vs-in-javascript">if condition vs && </a></li>
+<li><a href="https://stackoverflow.com/questions/30795525/performance-now-vs-date-now">performance.now() vs Date.now()</a></li>
     </ul>
   </details>
