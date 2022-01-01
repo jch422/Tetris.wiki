@@ -90,7 +90,8 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.28">12.28</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.29">12.29</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.30">12.30 Heroku & Netlify</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/01.01">01.01 Canvas</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.31">12.31 Canvas</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/01.01">01.01 Canvas Resize</a></li>
 </ul>
 </details>
 </li>
