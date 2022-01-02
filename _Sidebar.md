@@ -100,7 +100,7 @@
 <details>
 <summary>01/02 ~ 01/08</summary>
 <ul>
-<li><a href="">TO BE ADDED</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/01.02">01.02 Score</a></li>
 </ul>
 </details>
 </li>
