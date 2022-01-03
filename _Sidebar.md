@@ -123,6 +123,7 @@
       <li><a href="https://github.com/jch422/Tetris/wiki/%EB%B0%A9%ED%96%A5%ED%82%A4-hold-%EC%97%90%EB%9F%AC-%232">방향키 hold 에러 #2</a></li>    
       <li><a href="https://github.com/jch422/Tetris/wiki/%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EC%97%90%EB%9F%AC">새로고침 에러</a></li>
       <li><a href="https://github.com/jch422/Tetris/wiki/cancelAnimationFrame-%EC%98%A4%EB%A5%98">cancelAnimationFrame 에러</a></li>
+      <li><a href="https://github.com/jch422/Tetris/wiki/page-not-found-&-unexpected-token-:sweat:">Netlify 새로고침 & 라우팅 오류</a></li>
 </ul>
   </details>
   
