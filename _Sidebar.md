@@ -101,8 +101,10 @@
 <summary>01/02 ~ 01/08</summary>
 <ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/01.02">01.02 Score</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/01.03">01.03 Score</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/01.05">01.05 Score</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/01.03">01.03 </a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/01.05">01.05 </a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/01.06">01.06 </a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/01.07">01.07 Settings</a></li>
 
 </ul>
 </details>
