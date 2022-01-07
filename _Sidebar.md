@@ -113,13 +113,6 @@
 </details>
 
   <details>
-    <summary>:brain: 기술 공유</summary>
-    <ul>
-    <li><a href="#">Socket.IO</a></li>
-    </ul>
-  </details>
-
-  <details>
     <summary>:thinking: 트러블슈팅</summary>
     <ul>
       <li><a href="https://github.com/jch422/Tetris/wiki/%EB%B0%A9%ED%96%A5%ED%82%A4-hold-%EC%97%90%EB%9F%AC-%231">방향키 hold 에러 #1</a></li>
