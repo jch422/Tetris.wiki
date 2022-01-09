@@ -76,7 +76,7 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/12.20">12.20 React.memo</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.23">12.23</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.24">12.24</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.25">12.25</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.25">12.25 Context api</a></li>
 </ul>
 </details>
 </li>
