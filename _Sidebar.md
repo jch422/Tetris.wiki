@@ -86,7 +86,7 @@
 <summary>12/26 ~ 01/01</summary>
 <ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.26">12.26</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.27">12.27</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.27">12.27 Items Effect</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.28">12.28 Title</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.29">12.29 Item Fix</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.30">12.30 Heroku & Netlify</a></li>
