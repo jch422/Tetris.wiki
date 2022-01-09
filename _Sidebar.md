@@ -74,7 +74,7 @@
 <ul>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.19">12.19 Items</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.20">12.20 React.memo</a></li>
-    <li><a href="https://github.com/jch422/Tetris/wiki/12.23">12.23</a></li>
+    <li><a href="https://github.com/jch422/Tetris/wiki/12.23">12.23 Item Portal</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.24">12.24 DropToBottom</a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/12.25">12.25 Context api</a></li>
 </ul>
