@@ -105,9 +105,14 @@
     <li><a href="https://github.com/jch422/Tetris/wiki/01.05">01.05 BGM </a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/01.06">01.06 Error </a></li>
     <li><a href="https://github.com/jch422/Tetris/wiki/01.07">01.07 Settings</a></li>
-
 </ul>
 </details>
+</li>
+
+<li>
+<ul>
+<li><a href="https://github.com/jch422/Tetris/wiki/01.10">updates</a></li>
+</ul>
 </li>
 
 </ul>
